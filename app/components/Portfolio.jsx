@@ -343,6 +343,16 @@ export default function Portfolio() {
       anim: useFadeIn(100),
     },
     {
+      title: "Alola — موقع معرض أعمال مصممة جرافيك",
+      category: "SaaS Platform",
+      description: "تصميم وتطوير موقع تعريفي ومعرض أعمال شخصي متكامل للمصممة عُلا (Alola) المتخصصة في الهويات البصرية وتصاميم وسائل التواصل الاجتماعي. يتميز الموقع بواجهة داكنة راقية (Dark Mode) وألوان متباينة تبرز الجانب الفني والإبداعي، مع تسهيل تصفح الأعمال والتواصل المباشر.",
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+      image: "/project5.jpeg",
+      url: "https://alola-design.vercel.app/",
+      icon: <Cpu size={24} className="text-[#7C3AED]" />,
+      anim: useFadeIn(100),
+    },
+    {
       title: "الموقع الرسمي لصالة يوم اللياقة – Fitness Day",
       category: "FinTech Solution",
       description: "طورنا موقعًا عصريًا يعكس روح النشاط والحيوية الخاصة بالعلامة،مع تصميم جذاب يبرز الخدمات والبرامج التدريبية بشكل واضح.ساهم الموقع في تحسين عرض الباقات وزيادة تفاعل المستخدمين،مما عزز من قدرة الصالة على جذب عملاء جدد.",
